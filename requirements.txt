@@ -1,0 +1,13 @@
+numpy
+pandas
+yfinance
+scipy
+statsmodels
+scikit-learn
+hmmlearn
+lightgbm
+shap
+tensorflow
+matplotlib
+seaborn
+plotly
